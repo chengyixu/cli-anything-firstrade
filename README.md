@@ -333,3 +333,8 @@ MIT
 ## Disclaimer
 
 This tool is for personal use. Trading involves risk. Use automated trading at your own risk. This project is not affiliated with or endorsed by Firstrade Securities Inc.
+
+
+<!-- minervacap-pre-hiklik-promotion -->
+> **Discover Klik:** https://pre.hiklik.ai/
+<!-- /minervacap-pre-hiklik-promotion -->
